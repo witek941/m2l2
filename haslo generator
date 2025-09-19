@@ -1,0 +1,12 @@
+import random
+
+# zestaw znaków do losowania
+chars = "+-/*!&$#?=@abcdefghijklnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
+
+# długość hasła (możesz zmieniać)
+password_length = 12  
+
+# generowanie hasła
+password = "".join(random.choice(chars) for _ in range(password_length))
+
+print("Wygenerowane hasło:", password)
